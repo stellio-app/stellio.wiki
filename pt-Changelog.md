@@ -1,8 +1,17 @@
-> 🇵🇹 [Início](pt-Home) · [Instalação](pt-Installation) · [Primeiros passos](pt-Getting-Started) · [Biblioteca](pt-Library) · [Impressoras](pt-Printers) · [Filamento](pt-Filament) · [Transferências](pt-Downloads) · [Inteligência artificial](pt-AI) · [Custos e gestão](pt-Costs-and-Management) · [Acesso remoto e móvel](pt-Remote-Access) · [Edição servidor](pt-Server-Edition) · [Definições e dados](pt-Settings-and-Data) · [Resolução de problemas](pt-Troubleshooting) · [Contribuir](pt-Contributing) · **Novidades**
+> 🇵🇹 [Início](pt-Home) · [Instalação](pt-Installation) · [Primeiros passos](pt-Getting-Started) · [Guia passo a passo](pt-How-To) · [Biblioteca](pt-Library) · [Impressoras](pt-Printers) · [Filamento](pt-Filament) · [Transferências](pt-Downloads) · [Inteligência artificial](pt-AI) · [Custos e gestão](pt-Costs-and-Management) · [Acesso remoto e móvel](pt-Remote-Access) · [Edição servidor](pt-Server-Edition) · [Definições e dados](pt-Settings-and-Data) · [Resolução de problemas](pt-Troubleshooting) · [Contribuir](pt-Contributing) · **Novidades**
 
 # Novidades
 
 As novidades de cada versão do Stellio (página gerada automaticamente a partir do changelog).
+
+## v1.0.8
+
+- Open Filament Database integrado: procure uma bobina (marca, material, cor) no catálogo aberto e crie-a com um clique, com peso, diâmetro e densidade já preenchidos
+- OpenPrintTag integrado: importação e exportação de etiquetas NFC de bobinas (ficheiro .bin), peso consumido atualizado na etiqueta
+- Aplicação Android: leitura e escrita de etiquetas NFC OpenPrintTag diretamente a partir do telemóvel
+- Inventário de filamento (parte Manual): botão «Catálogo e etiquetas» e exportação / escrita NFC da etiqueta em cada bobina
+- Impressoras: cada impressora pode ter o seu próprio slicer predefinido (OrcaSlicer, QIDIStudio, Bambu Studio…); o envio para o slicer usa-o com os perfis (definições, filamento) associados à impressora e a lista de perfis adapta-se (sugestão de um utilizador)
+- Aplicação Android: atualização diretamente a partir da app — ao abrir, uma janela avisa da nova versão publicada no GitHub e propõe descarregá-la e instalá-la com um toque (soma de verificação confirmada)
 
 ## v1.0.7
 
@@ -230,21 +239,6 @@ As novidades de cada versão do Stellio (página gerada automaticamente a partir
 - Biblioteca: o selo «Novo» dos arquivos recentes agora está traduzido para todos os idiomas
 - Documentação: os README (8 idiomas) mostram mais capturas das funções principais e listam as marcas e modelos de impressoras compatíveis
 - Inventários (Spoolman / manual / TigerTag): cada secção pode ser recolhida como nas Definições e o estado é memorizado
-
-## v0.8.3
-
-- Definições: nova opção «Desempenho das miniaturas» (Automático / Económico / Normal / Rápido) para escolher quantas miniaturas são desenhadas ao mesmo tempo; em automático, uma máquina modesta desenha apenas uma de cada vez e uma regeneração grande é espalhada no tempo
-- Miniaturas: o indicador de progresso está traduzido («Miniaturas: 120/800 · pendentes: 680»), mostra o número de renders simultâneos e reinicia a cada atualização
-- Miniaturas de 3MF multicoloridos: leitura mais rápida das cores pintadas
-- Miniaturas: os modelos muito detalhados (flocos de neve, peças vazadas ou planas, até 400 000 triângulos) já não são deformados em estilhaços; os 3MF enormes (dezenas de MB de malha) usam as pré-visualizações de placas do slicer, instantâneas e fiéis; as miniaturas afetadas são regeneradas automaticamente
-- Correção: durante a geração de miniaturas, a biblioteca já não desaparece com «Erro de ligação» (leitura protegida da cache, lista mantida no ecrã, nova tentativa automática)
-- Miniaturas em rede (SMB): cópia muito mais rápida em blocos grandes, no máximo 2 leituras simultâneas para não saturar o NAS, pausa automática de um servidor inacessível e uma mensagem de erro clara (em vez de «expected str, bytes or os.PathLike object, not NoneType»)
-- Miniaturas 3MF: o fundo branco das pré-visualizações do slicer é removido (objeto recortado sobre o fundo escuro) e as que mostram a mesa quadriculada são descartadas em favor da renderização 3D com as cores do arquivo; as miniaturas afetadas, incluindo as de rede, são regeneradas automaticamente
-- Miniaturas 3MF do PrusaSlicer: a pré-visualização do slicer com a mesa quadriculada já não é usada; a peça é renderizada em 3D como um STL (malha completa, cor do filamento do arquivo); as miniaturas afetadas são regeneradas automaticamente
-- Miniaturas 3MF do PrusaSlicer: um arquivo cujos filamentos têm todos a mesma cor é renderizado como peça de cor única (malha completa) em vez de um render multicolorido simplificado; 3MF multicoloridos mantêm mais triângulos. Console: avisos de rede SMB inofensivos ocultados, constantes de diálogos do pywebview atualizadas
-- Definições › Tarifas de impressão: a margem de preço (%) volta a poder ser definida uma só vez; é o valor predefinido da calculadora de custos e dos orçamentos
-- Histórico de impressão: o preço de venda (custo + margem) é mostrado junto ao custo quando há uma margem definida; as estatísticas e os relatórios continuam baseados no custo real
-- Windows: um ícone do Stellio aparece junto ao relógio enquanto o Stellio está em execução (clique = abrir, clique direito = Abrir / Sair); versão portátil: a pasta do navegador integrado é verificada antes de abrir e o detalhe do erro é escrito nos registos se a janela não abrir
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

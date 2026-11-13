@@ -1,8 +1,17 @@
-> 🇬🇧 [Home](en-Home) · [Installation](en-Installation) · [Getting started](en-Getting-Started) · [Library](en-Library) · [Printers](en-Printers) · [Filament](en-Filament) · [Downloads](en-Downloads) · [Artificial intelligence](en-AI) · [Costs and management](en-Costs-and-Management) · [Remote and mobile access](en-Remote-Access) · [Server edition](en-Server-Edition) · [Settings and data](en-Settings-and-Data) · [Troubleshooting](en-Troubleshooting) · [Contributing](en-Contributing) · **What's new**
+> 🇬🇧 [Home](en-Home) · [Installation](en-Installation) · [Getting started](en-Getting-Started) · [Step-by-step guide](en-How-To) · [Library](en-Library) · [Printers](en-Printers) · [Filament](en-Filament) · [Downloads](en-Downloads) · [Artificial intelligence](en-AI) · [Costs and management](en-Costs-and-Management) · [Remote and mobile access](en-Remote-Access) · [Server edition](en-Server-Edition) · [Settings and data](en-Settings-and-Data) · [Troubleshooting](en-Troubleshooting) · [Contributing](en-Contributing) · **What's new**
 
 # What's new
 
 What each Stellio version brings (page generated automatically from the changelog).
+
+## v1.0.8
+
+- Open Filament Database integrated: search a spool (brand, material, colour) in the open catalog and create it in one click with weight, diameter and density already filled in
+- OpenPrintTag integrated: import and export of NFC spool tags (.bin file), consumed weight updated on the tag
+- Android app: read and write OpenPrintTag NFC tags straight from the phone
+- Filament inventory (Manual part): “Catalog & tags” button and tag export / NFC writing on each spool
+- Printers: each printer can have its own default slicer (OrcaSlicer, QIDIStudio, Bambu Studio…); sending to the slicer uses it with the profiles (settings, filament) linked to the printer, and the profile list follows (user suggestion)
+- Android app: update straight from the app — on opening, a dialog announces the new version published on GitHub and offers to download and install it in one tap (checksum verified)
 
 ## v1.0.7
 
@@ -230,21 +239,6 @@ What each Stellio version brings (page generated automatically from the changelo
 - Library: the “New” badge on recent files is now translated in every language
 - Documentation: the READMEs (8 languages) show more screenshots of key features and list the supported printer brands and models
 - Inventories (Spoolman / manual / TigerTag): each section can be collapsed like the Settings sections, state is remembered
-
-## v0.8.3
-
-- Settings: new "Thumbnail performance" option (Automatic / Eco / Normal / Fast) to choose how many thumbnails are drawn at the same time; in automatic mode a modest machine draws only one at a time and a large regeneration is spread out
-- Thumbnails: the progress indicator is translated ("Thumbnails: 120/800 · pending: 680"), shows the number of simultaneous renders and restarts on every refresh
-- Multicolor 3MF thumbnails: faster reading of painted colors
-- Thumbnails: very detailed models (snowflakes, perforated or flat parts, up to 400,000 triangles) are no longer shredded into shards; huge 3MF files (tens of MB of mesh) use the slicer's plate previews, instant and faithful; affected thumbnails are regenerated automatically
-- Fix: during thumbnail generation, the library no longer disappears with "Connection error" (protected cache reading, list kept on screen, automatic retry)
-- Network (SMB) thumbnails: much faster copy using large blocks, at most 2 simultaneous reads so the NAS is not overloaded, automatic pause for an unreachable server, and a clear error message (instead of "expected str, bytes or os.PathLike object, not NoneType")
-- 3MF thumbnails: the white background of slicer previews is removed (object cropped onto the dark background) and previews showing the grid bed are discarded in favor of the 3D render using the file's colors; affected thumbnails, including network ones, are regenerated automatically
-- PrusaSlicer 3MF thumbnails: the slicer preview showing the grid bed is no longer used; the part is rendered in 3D like an STL (full mesh, the file's filament color); affected thumbnails are regenerated automatically
-- PrusaSlicer 3MF thumbnails: a file whose filaments all share the same colour is now rendered as a single-colour part (full mesh) instead of a simplified multicolour render; multicolour 3MFs keep more triangles. Console: harmless SMB network warnings hidden, pywebview dialog constants updated
-- Settings › Print pricing: the pricing margin (%) can be set once again; it is the default value for the cost calculator and quotes
-- Print history: the sale price (cost + margin) is shown next to the cost when a margin is set; statistics and reports remain based on the actual cost
-- Windows: a Stellio icon appears next to the clock while Stellio is running (click = open, right-click = Open / Quit); portable version: the built-in browser folder is checked before opening and the error details are written to the logs if the window cannot open
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

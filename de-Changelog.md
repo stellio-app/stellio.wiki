@@ -1,8 +1,17 @@
-> 🇩🇪 [Startseite](de-Home) · [Installation](de-Installation) · [Erste Schritte](de-Getting-Started) · [Bibliothek](de-Library) · [Drucker](de-Printers) · [Filament](de-Filament) · [Downloads](de-Downloads) · [Künstliche Intelligenz](de-AI) · [Kosten und Verwaltung](de-Costs-and-Management) · [Fern- und mobiler Zugriff](de-Remote-Access) · [Server-Edition](de-Server-Edition) · [Einstellungen und Daten](de-Settings-and-Data) · [Fehlerbehebung](de-Troubleshooting) · [Mitwirken](de-Contributing) · **Neuigkeiten**
+> 🇩🇪 [Startseite](de-Home) · [Installation](de-Installation) · [Erste Schritte](de-Getting-Started) · [Schritt-für-Schritt-Anleitung](de-How-To) · [Bibliothek](de-Library) · [Drucker](de-Printers) · [Filament](de-Filament) · [Downloads](de-Downloads) · [Künstliche Intelligenz](de-AI) · [Kosten und Verwaltung](de-Costs-and-Management) · [Fern- und mobiler Zugriff](de-Remote-Access) · [Server-Edition](de-Server-Edition) · [Einstellungen und Daten](de-Settings-and-Data) · [Fehlerbehebung](de-Troubleshooting) · [Mitwirken](de-Contributing) · **Neuigkeiten**
 
 # Neuigkeiten
 
 Was jede Stellio-Version bringt (Seite wird automatisch aus dem Changelog erzeugt).
+
+## v1.0.8
+
+- Open Filament Database integriert: Spule (Marke, Material, Farbe) im offenen Katalog suchen und mit einem Klick anlegen – Gewicht, Durchmesser und Dichte sind schon ausgefüllt
+- OpenPrintTag integriert: Import und Export von NFC-Spulenetiketten (.bin-Datei), verbrauchtes Gewicht wird auf dem Etikett aktualisiert
+- Android-App: OpenPrintTag-NFC-Etiketten direkt mit dem Telefon lesen und schreiben
+- Filament-Inventar (Teil Manuell): Schaltfläche „Katalog & Etiketten“ sowie Tag-Export / NFC-Schreiben bei jeder Spule
+- Drucker: Jeder Drucker kann seinen eigenen Standard-Slicer haben (OrcaSlicer, QIDIStudio, Bambu Studio …); das Senden an den Slicer nutzt ihn mit den dem Drucker zugeordneten Profilen (Einstellungen, Filament), und die Profilliste passt sich an (Nutzervorschlag)
+- Android-App: Aktualisierung direkt in der App – beim Öffnen meldet ein Dialog die neue auf GitHub veröffentlichte Version und bietet Download und Installation mit einem Tipp an (Prüfsumme wird kontrolliert)
 
 ## v1.0.7
 
@@ -230,21 +239,6 @@ Was jede Stellio-Version bringt (Seite wird automatisch aus dem Changelog erzeug
 - Bibliothek: Das Label „Neu“ bei neuen Dateien ist jetzt in allen Sprachen übersetzt
 - Dokumentation: Die READMEs (8 Sprachen) zeigen mehr Screenshots der Kernfunktionen und listen die unterstützten Druckermarken und -modelle auf
 - Inventare (Spoolman / manuell / TigerTag): jeder Bereich lässt sich wie in den Einstellungen einklappen, der Zustand wird gespeichert
-
-## v0.8.3
-
-- Einstellungen: neue Option „Vorschau-Leistung“ (Automatisch / Sparsam / Normal / Schnell), um zu wählen, wie viele Vorschaubilder gleichzeitig erzeugt werden; im Automatikmodus erzeugt ein schwächerer Rechner nur eines nach dem anderen und eine große Neuerzeugung wird gestreckt
-- Vorschaubilder: Der Fortschrittsanzeiger ist übersetzt („Vorschaubilder: 120/800 · ausstehend: 680“), zeigt die Zahl gleichzeitiger Renderings und startet bei jeder Aktualisierung neu
-- Mehrfarbige 3MF-Vorschaubilder: schnelleres Einlesen der gemalten Farben
-- Vorschaubilder: sehr detaillierte Modelle (Schneeflocken, durchbrochene oder flache Teile, bis 400.000 Dreiecke) werden nicht mehr in Splitter zerlegt; riesige 3MF-Dateien (mehrere zehn MB Mesh) verwenden die Plattenvorschauen des Slicers, sofort und originalgetreu; betroffene Vorschaubilder werden automatisch neu erzeugt
-- Korrektur: Während der Vorschau-Erzeugung verschwindet die Bibliothek nicht mehr mit „Verbindungsfehler“ (geschütztes Lesen des Caches, Liste bleibt sichtbar, automatischer neuer Versuch)
-- Vorschaubilder im Netzwerk (SMB): deutlich schnelleres Kopieren in großen Blöcken, höchstens 2 gleichzeitige Lesevorgänge, damit das NAS nicht überlastet wird, automatische Pause bei nicht erreichbarem Server und eine klare Fehlermeldung (statt „expected str, bytes or os.PathLike object, not NoneType“)
-- 3MF-Vorschaubilder: Der weiße Hintergrund von Slicer-Vorschauen wird entfernt (Objekt auf dunklem Hintergrund zugeschnitten), und Vorschauen mit sichtbarem Gitterbett werden zugunsten des 3D-Renderings in den Dateifarben verworfen; betroffene Vorschaubilder, auch im Netzwerk, werden automatisch neu erzeugt
-- PrusaSlicer-3MF-Vorschaubilder: Die Slicer-Vorschau mit dem Gitterbett wird nicht mehr verwendet; das Teil wird wie eine STL in 3D gerendert (volles Mesh, Filamentfarbe der Datei); betroffene Vorschaubilder werden automatisch neu erzeugt
-- PrusaSlicer-3MF-Miniaturen: Eine Datei, deren Filamente alle dieselbe Farbe haben, wird als einfarbiges Teil (volles Mesh) statt als vereinfachte Mehrfarbdarstellung gerendert; mehrfarbige 3MF behalten mehr Dreiecke. Konsole: harmlose SMB-Netzwerkwarnungen ausgeblendet, pywebview-Dialogkonstanten aktualisiert
-- Einstellungen › Druckpreise: Der Preisaufschlag (%) lässt sich wieder einmalig festlegen; er dient als Standardwert für Kostenrechner und Angebote
-- Druckverlauf: Der Verkaufspreis (Kosten + Aufschlag) wird neben den Kosten angezeigt, wenn ein Aufschlag festgelegt ist; Statistiken und Berichte basieren weiterhin auf den Selbstkosten
-- Windows: Solange Stellio läuft, erscheint ein Stellio-Symbol neben der Uhr (Klick = öffnen, Rechtsklick = Öffnen / Beenden); portable Version: Der Ordner des integrierten Browsers wird vor dem Öffnen geprüft, und bei Fehlern beim Öffnen des Fensters werden die Details ins Protokoll geschrieben
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

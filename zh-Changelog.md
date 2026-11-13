@@ -1,8 +1,17 @@
-> 🇨🇳 [首页](zh-Home) · [安装](zh-Installation) · [快速上手](zh-Getting-Started) · [资料库](zh-Library) · [打印机](zh-Printers) · [耗材](zh-Filament) · [下载](zh-Downloads) · [人工智能](zh-AI) · [成本与管理](zh-Costs-and-Management) · [远程与移动访问](zh-Remote-Access) · [服务器版](zh-Server-Edition) · [设置与数据](zh-Settings-and-Data) · [故障排除](zh-Troubleshooting) · [参与贡献](zh-Contributing) · **更新日志**
+> 🇨🇳 [首页](zh-Home) · [安装](zh-Installation) · [快速上手](zh-Getting-Started) · [分步指南](zh-How-To) · [资料库](zh-Library) · [打印机](zh-Printers) · [耗材](zh-Filament) · [下载](zh-Downloads) · [人工智能](zh-AI) · [成本与管理](zh-Costs-and-Management) · [远程与移动访问](zh-Remote-Access) · [服务器版](zh-Server-Edition) · [设置与数据](zh-Settings-and-Data) · [故障排除](zh-Troubleshooting) · [参与贡献](zh-Contributing) · **更新日志**
 
 # 更新日志
 
 Stellio 每个版本的新内容（本页根据更新日志自动生成）。
+
+## v1.0.8
+
+- 已集成 Open Filament Database：在开放目录中搜索料盘（品牌、材料、颜色），一键创建，重量、直径和密度自动填写
+- 已集成 OpenPrintTag：导入和导出料盘 NFC 标签（.bin 文件），并在标签上更新已消耗重量
+- Android 应用：直接用手机读取和写入 OpenPrintTag NFC 标签
+- 耗材库存（手动部分）：新增“目录与标签”按钮，每个料盘可导出标签 / 写入 NFC
+- 打印机：每台打印机可单独指定默认切片软件（OrcaSlicer、QIDIStudio、Bambu Studio 等）；发送到切片软件时使用它，并加载与该打印机关联的配置（设置、耗材），配置列表也随之调整（来自用户建议）
+- Android 应用：可直接在应用内更新——打开应用时会提示 GitHub 上发布的新版本，一键下载并安装（会校验文件校验和）
 
 ## v1.0.7
 
@@ -230,21 +239,6 @@ Stellio 每个版本的新内容（本页根据更新日志自动生成）。
 - 文件库：近期文件的“新”标记现已翻译成所有语言
 - 文档：README（8 种语言）新增更多关键功能截图，并列出支持的打印机品牌和型号
 - 库存（Spoolman / 手动 / TigerTag）：每个分区都可像设置页一样折叠，并会记住状态
-
-## v0.8.3
-
-- 设置：新增“缩略图性能”选项（自动 / 节能 / 普通 / 快速），可选择同时绘制多少张缩略图；自动模式下，配置较低的电脑一次只绘制一张，大规模重新生成会被分散进行
-- 缩略图：进度指示器已翻译（“缩略图：120/800 · 等待中：680”），显示同时渲染的数量，并在每次刷新时重新启动
-- 多色 3MF 缩略图：更快地读取涂色信息
-- 缩略图：高细节模型（雪花、镂空或扁平零件，最多 40 万个三角形）不再被破坏成碎片；超大 3MF（数十 MB 网格）改用切片软件的盘面预览，即时且准确；受影响的缩略图会自动重新生成
-- 修复：生成缩略图期间，文件库不再因“连接错误”而消失（缓存读取受保护、列表保留在屏幕上、自动重试）
-- 网络（SMB）缩略图：以大块方式复制，速度大幅提升；同时最多 2 个读取，避免 NAS 过载；无法访问的服务器会自动暂停；错误信息更清晰（不再显示“expected str, bytes or os.PathLike object, not NoneType”）
-- 3MF 缩略图：去除切片软件预览的白色背景（对象裁剪后置于深色背景上），并舍弃显示网格热床的预览，改用带文件颜色的 3D 渲染；受影响的缩略图（包括网络位置）会自动重新生成
-- PrusaSlicer 3MF 缩略图：不再使用带网格热床的切片软件预览；零件像 STL 一样以 3D 渲染（完整网格、文件中的耗材颜色）；受影响的缩略图会自动重新生成
-- PrusaSlicer 3MF 缩略图：所有耗材颜色相同的文件现在渲染为单色零件（完整网格），而不是简化的多色渲染；多色 3MF 保留更多三角面。控制台：隐藏无害的 SMB 网络警告，更新 pywebview 对话框常量
-- 设置 › 打印价格：价格利润率（%）可再次一次性设置，作为成本计算器和报价单的默认值
-- 打印历史：设置利润率后，成本旁会显示售价（成本 + 利润率）；统计和报告仍基于实际成本
-- Windows：Stellio 运行期间，时钟旁会显示 Stellio 图标（单击 = 打开，右键 = 打开 / 退出）；便携版：打开前检查内置浏览器文件夹，若窗口无法打开，会把错误详情写入日志
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 
