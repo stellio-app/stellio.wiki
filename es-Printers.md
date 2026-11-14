@@ -34,6 +34,9 @@ Los demás modelos que hablan el mismo protocolo suelen funcionar. Cuéntenos en
 - **Reimprimir como la última vez** desde el historial.
 - **Modo colaborativo ligero**: avisa si otro dispositivo está viendo el archivo o antes de un doble envío.
 - **Abrir en el slicer** desde «Mis G-codes».
+- **Slicer por impresora**: cada impresora puede tener su propio slicer por defecto (OrcaSlicer, QIDIStudio, Bambu Studio…). El envío lo usa con los perfiles (ajustes, filamento) asociados a esa impresora y la lista de perfiles se adapta.
+
+[![Un slicer por impresora](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/printer-slicer.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/printer-slicer.png)
 
 ## Durante la impresión
 - **Enchufe inteligente** (Shelly, Tasmota, Home Assistant): Stellio lee los vatios y registra el consumo real (kWh) y el coste.

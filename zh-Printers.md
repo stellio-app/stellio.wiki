@@ -34,6 +34,9 @@
 - 从历史中**按上次的方式重新打印**。
 - **轻量协作模式**：当另一台设备正在查看该文件，或在重复发送前给出提醒。
 - 在“我的 G-code”中**在切片软件中打开**。
+- **每台打印机独立的切片软件**：每台打印机都可以设置自己的默认切片软件（OrcaSlicer、QIDIStudio、Bambu Studio…）。发送时使用它以及绑定到该打印机的配置（设置、耗材），配置列表也会随之调整。
+
+[![每台打印机一个切片软件](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/printer-slicer.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/printer-slicer.png)
 
 ## 打印过程中
 - **智能插座**（Shelly、Tasmota、Home Assistant）：Stellio 读取瓦数，记录实际用电量（kWh）和成本。

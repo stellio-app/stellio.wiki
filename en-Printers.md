@@ -34,6 +34,9 @@ Other models that speak the same protocol usually work. Tell us on GitHub if you
 - **Reprint like last time** from the history.
 - **Light collaborative mode**: warns if another device is viewing the file or before a double send.
 - **Open in slicer** from "My G-codes".
+- **Slicer per printer**: each printer can have its own default slicer (OrcaSlicer, QIDIStudio, Bambu Studio…). Sending uses it with the profiles (settings, filament) attached to that printer, and the profile list adapts.
+
+[![One slicer per printer](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/printer-slicer.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/printer-slicer.png)
 
 ## During the print
 - **Smart plug** (Shelly, Tasmota, Home Assistant): Stellio reads the watts and records real consumption (kWh) and cost.

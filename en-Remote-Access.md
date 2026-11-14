@@ -5,7 +5,10 @@
 ## Phone and tablet
 - **QR code** for mobile access to the library (**installable PWA**).
 - **Android companion app**: a dedicated QR code (Settings → mobile access) downloads the APK. It handles internal and external addresses with automatic switching, QR pairing, photos straight from a print, and reading/writing OpenPrintTag NFC tags.
+- **Android app update**: on launch, a dialog announces the new version published on GitHub and offers to download and install it in one tap (checksum verified).
 - Full-screen **workshop mode** for tablet/phone.
+
+[![Android app update](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/android-update.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/android-update.png)
 
 ## Remote access
 - **Cloudflare Tunnel** (free, random or fixed address), or a **custom address** (domain name, DynDNS, VPN, Tailscale…) to avoid Cloudflare, with a one-click return to Cloudflare.

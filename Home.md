@@ -19,4 +19,4 @@
 | 🇨🇳 **[中文](zh-Home)** | [分步指南](zh-How-To) · [安装](zh-Installation) · [更新日志](zh-Changelog) |
 | 🇯🇵 **[日本語](ja-Home)** | [ステップバイステップガイド](ja-How-To) · [インストール](ja-Installation) · [更新履歴](ja-Changelog) |
 
-**[⬇️ Download](https://github.com/stellio-app/stellio/releases)** · **[▶ Online demo](https://demo.stellio-app.com)** · **[🌐 stellio-app.com](https://stellio-app.com)** · **[💬 Discord](https://discord.gg/ySxpHvS6bd)**
+**[📖 Documentation](https://stellio-app.com/docs/)** · **[⬇️ Download](https://github.com/stellio-app/stellio/releases)** · **[▶ Online demo](https://demo.stellio-app.com)** · **[🌐 stellio-app.com](https://stellio-app.com)** · **[💬 Discord](https://discord.gg/ySxpHvS6bd)**

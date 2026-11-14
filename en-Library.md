@@ -20,10 +20,16 @@
 - **"Print soon" queue**, reorderable, sendable to the slicer.
 - **Bulk rename** (find/replace, prefix, suffix, numbering) with a preview.
 - **Undo deletions** (`Ctrl+Z`) thanks to a 5-minute temporary trash; also works for tags, projects and sources.
+- **Green / red halo** around the thumbnail: green for a file already printed successfully, red for a failed print (gallery and details views).
+- **Already printed** (⋯ menu of a file): record by hand a print made elsewhere — pick the printer, the settings (slicer profile) and the spool, then **Success** or **Failed**. The file joins the “Printed OK” / “Failed” filters and its details sheet (right-click) shows the printer, settings and spool.
 - Fast selection: `Shift+click` for a range, arrows + `Enter`.
 - **Duplicate detection** (exact and similar geometry).
 - **Model origin**: source link, author, license, notes, download date.
 - **Drag and drop** 3D files from your file explorer, also through a browser.
+
+[![Green (success) and red (failed) halo on thumbnails](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/library-halo.png)
+
+[![“Already printed”: printer, settings, spool](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/en/already-printed.png)
 
 ## Search
 - Classic search and **AI semantic search** ("I'm looking for a support for…"), with recent searches remembered.

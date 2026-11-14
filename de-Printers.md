@@ -34,6 +34,9 @@ Andere Modelle mit demselben Protokoll funktionieren in der Regel. Sagen Sie uns
 - **Erneut drucken wie beim letzten Mal** aus dem Verlauf.
 - **Leichter Mehrbenutzermodus**: warnt, wenn ein anderes Gerät die Datei ansieht oder vor einem doppelten Senden.
 - **Im Slicer öffnen** aus „Meine G-Codes".
+- **Slicer pro Drucker**: Jeder Drucker kann seinen eigenen Standard-Slicer haben (OrcaSlicer, QIDIStudio, Bambu Studio…). Das Senden nutzt ihn mit den diesem Drucker zugeordneten Profilen (Einstellungen, Filament), die Profilliste passt sich an.
+
+[![Ein Slicer pro Drucker](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/printer-slicer.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/printer-slicer.png)
 
 ## Während des Drucks
 - **Smarte Steckdose** (Shelly, Tasmota, Home Assistant): Stellio liest die Watt und speichert den realen Verbrauch (kWh) und die Kosten.

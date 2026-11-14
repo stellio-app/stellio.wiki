@@ -20,10 +20,16 @@
 - **「近日印刷」**キュー。並べ替え可能で、スライサーへ送信できます。
 - **一括リネーム**（検索/置換、接頭辞、接尾辞、連番）。プレビュー付き。
 - **削除の取り消し**（`Ctrl+Z`）：5 分間の一時ごみ箱による。タグ、プロジェクト、ソースにも対応。
+- サムネイルの周りの**緑／赤のハロー**：印刷に成功したファイルは緑、失敗したものは赤（ギャラリー表示・詳細表示）。
+- **印刷済み**（ファイルの ⋯ メニュー）：他の場所で行った印刷を手動で記録します。プリンター、設定（スライサーのプロファイル）、スプールを選び、**成功**または**失敗**を押します。ファイルは「成功済み」／「失敗済み」フィルターに入り、右クリックの詳細にもプリンター・設定・スプールが表示されます。
 - 高速選択：`Shift+クリック` で範囲選択、矢印キー + `Enter`。
 - **重複検出**（完全一致および形状が近いもの）。
 - **モデルの出典**：元リンク、作者、ライセンス、メモ、ダウンロード日。
 - エクスプローラーから 3D ファイルを**ドラッグ＆ドロップ**。ブラウザ経由でも可能。
+
+[![サムネイルの緑（成功）と赤（失敗）のハロー](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/library-halo.png)
+
+[![「印刷済み」：プリンター・設定・スプール](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/already-printed.png)
 
 ## 検索
 - 通常の検索と **AI セマンティック検索**（「〜用のホルダーを探しています」）。最近の検索も記憶。

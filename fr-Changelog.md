@@ -4,6 +4,16 @@
 
 Les nouveautés de chaque version de Stellio (page générée automatiquement à partir du changelog).
 
+## v1.0.9
+
+- Application Android : nouvelle icône avec le logo Stellio (emblème en relief sur fond sombre, icône adaptative)
+- Bibliothèque : halo vert autour de la miniature des fichiers déjà imprimés avec succès et halo rouge pour ceux dont l'impression a échoué (vue galerie et vue détails)
+- Bibliothèque : correction de l'affichage de tout le catalogue alors qu'un filtre (ex. « À retenter ») restait sélectionné après plusieurs clics rapides sur la même pastille
+- Menu d'actions d'un fichier : nouveau bouton « Déjà imprimé » (imprimante, réglages, bobine, Réussi/Raté) ; ces fichiers apparaissent dans Déjà réussis / À retenter et la fiche (clic droit) affiche l'imprimante, les réglages et la bobine
+- Refonte du wiki
+- Fiche du fichier (clic droit) : les boutons Envoyer au slicer / Ouvrir dans le viewer / Détail du coût passent sous la miniature, toujours visibles
+- Barre latérale : les catégories passent sous le logo (en-tête inchangé) ; un clic sur une catégorie ouvre le volet, qui se referme après le choix (clic ailleurs ou Échap aussi)
+
 ## v1.0.8
 
 - Open Filament Database intégré : cherchez une bobine (marque, matière, couleur) dans le catalogue ouvert et créez-la d'un clic avec poids, diamètre et densité déjà remplis
@@ -231,14 +241,6 @@ Les nouveautés de chaque version de Stellio (page générée automatiquement à
 - Imprimantes : le volume d'impression est suggéré automatiquement d'après le modèle (Bambu, Creality, Prusa, Elegoo, FlashForge…), modifiable
 - Historique : nouveau bouton pour créer un rapport d'impression partageable (image PNG avec miniature, durée, filament, imprimante et coût en option) à télécharger ou copier
 - Nouveau « Mode atelier » : affichage plein écran des imprimantes (progression, temps restant, températures) pensé pour tablette et téléphone, écran maintenu allumé, accessible aussi via #workshop
-
-## v0.8.4
-
-- Ajout d'imprimante : la vérification de compatibilité est à jour (Bambu X2D/P2S/H2, Elegoo Centauri Carbon 1 et 2 et résines Saturn/Mars, FlashForge 5M/5M Pro/AD5X, Creality K1/K2/Ender-3 V3/Hi sont reconnues comme compatibles et sélectionnent le bon type)
-- Ajout d'imprimante : le libellé Bambu Lab du sélecteur de type liste toutes les familles prises en charge (X1, X2D, P1, P2S, A1, H2)
-- Bibliothèque : le badge « Nouveau » des fichiers récents est maintenant traduit dans toutes les langues
-- Documentation : les README (8 langues) montrent davantage de captures d'écran des fonctions clés et listent les marques et modèles d'imprimantes pris en charge
-- Inventaires (Spoolman / manuel / TigerTag) : chaque section est repliable comme dans les paramètres, l'état est mémorisé
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

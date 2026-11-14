@@ -20,10 +20,16 @@
 - Coda **«Da stampare presto»**, riordinabile e inviabile allo slicer.
 - **Rinomina di massa** (trova/sostituisci, prefisso, suffisso, numerazione) con anteprima.
 - **Annulla eliminazioni** (`Ctrl+Z`) grazie a un cestino temporaneo di 5 minuti; vale anche per etichette, progetti e fonti.
+- **Alone verde / rosso** attorno alla miniatura: verde per un file già stampato con successo, rosso per una stampa fallita (viste galleria e dettagli).
+- **Già stampato** (menu ⋯ di un file): registra a mano una stampa fatta altrove — scegli stampante, impostazioni (profilo dello slicer) e bobina, poi **Riuscita** o **Fallita**. Il file entra nei filtri «Già riuscito» / «Già fallito» e la sua scheda (clic destro) mostra stampante, impostazioni e bobina.
 - Selezione rapida: `Maiusc+clic` per un intervallo, frecce + `Invio`.
 - **Rilevamento dei duplicati** (esatti e di geometria simile).
 - **Origine del modello**: link di origine, autore, licenza, note, data di download.
 - **Trascinamento** dei file 3D da Esplora risorse, anche tramite browser.
+
+[![Alone verde (riuscita) e rosso (fallita) sulle miniature](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/library-halo.png)
+
+[![«Già stampato»: stampante, impostazioni, bobina](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/already-printed.png)
 
 ## Ricerca
 - Ricerca classica e **ricerca semantica con IA** («cerco un supporto per…»), con le ricerche recenti memorizzate.

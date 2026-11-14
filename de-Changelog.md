@@ -4,6 +4,16 @@
 
 Was jede Stellio-Version bringt (Seite wird automatisch aus dem Changelog erzeugt).
 
+## v1.0.9
+
+- Android-App: neues Symbol mit dem Stellio-Logo (Emblem in Relief auf dunklem Hintergrund, adaptives Symbol)
+- Bibliothek: grüner Schimmer um die Vorschau erfolgreich gedruckter Dateien und roter Schimmer bei fehlgeschlagenen Drucken (Galerie- und Detailansicht)
+- Bibliothek: Fehler behoben, bei dem nach mehreren schnellen Klicks auf denselben Filter (z. B. „Erneut versuchen“) die ganze Bibliothek angezeigt wurde, obwohl der Filter aktiv blieb
+- Dateiaktionsmenü: neue Schaltfläche „Schon gedruckt“ (Drucker, Einstellungen, Spule, Erfolgreich/Fehlgeschlagen); diese Dateien erscheinen in den Filtern erfolgreich/erneut versuchen und das Detailblatt (Rechtsklick) zeigt Drucker, Einstellungen und Spule
+- Überarbeitung des Wikis
+- Dateidetails (Rechtsklick): Die Schaltflächen An Slicer senden / Im Viewer öffnen / Kostendetails liegen jetzt unter der Vorschau und bleiben sichtbar
+- Seitenleiste: Die Icon-Leiste liegt jetzt unter dem Logo; ein Klick auf eine Kategorie öffnet das Flyout, das sich nach der Auswahl schließt (Klick daneben oder Esc schließen es auch)
+
 ## v1.0.8
 
 - Open Filament Database integriert: Spule (Marke, Material, Farbe) im offenen Katalog suchen und mit einem Klick anlegen – Gewicht, Durchmesser und Dichte sind schon ausgefüllt
@@ -231,14 +241,6 @@ Was jede Stellio-Version bringt (Seite wird automatisch aus dem Changelog erzeug
 - Drucker: Der Bauraum wird automatisch aus dem Modell vorgeschlagen (Bambu, Creality, Prusa, Elegoo, FlashForge …) und bleibt änderbar
 - Verlauf: Neuer Button für einen teilbaren Druckbericht (PNG mit Vorschaubild, Dauer, Filament, Drucker und optional Kosten) zum Herunterladen oder Kopieren
 - Neuer „Werkstattmodus“: Vollbildanzeige der Drucker (Fortschritt, Restzeit, Temperaturen) für Tablet und Smartphone, hält den Bildschirm wach, auch über #workshop erreichbar
-
-## v0.8.4
-
-- Drucker hinzufügen: Die Kompatibilitätsprüfung ist aktuell (Bambu X2D/P2S/H2, Elegoo Centauri Carbon 1 und 2 sowie Saturn/Mars-Resin, FlashForge 5M/5M Pro/AD5X, Creality K1/K2/Ender-3 V3/Hi werden als kompatibel erkannt und wählen den passenden Typ)
-- Drucker hinzufügen: Die Bambu-Lab-Bezeichnung in der Typauswahl nennt jetzt alle unterstützten Familien (X1, X2D, P1, P2S, A1, H2)
-- Bibliothek: Das Label „Neu“ bei neuen Dateien ist jetzt in allen Sprachen übersetzt
-- Dokumentation: Die READMEs (8 Sprachen) zeigen mehr Screenshots der Kernfunktionen und listen die unterstützten Druckermarken und -modelle auf
-- Inventare (Spoolman / manuell / TigerTag): jeder Bereich lässt sich wie in den Einstellungen einklappen, der Zustand wird gespeichert
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

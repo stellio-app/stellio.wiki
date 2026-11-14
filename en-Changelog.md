@@ -4,6 +4,16 @@
 
 What each Stellio version brings (page generated automatically from the changelog).
 
+## v1.0.9
+
+- Android app: new icon with the Stellio logo (embossed emblem on a dark background, adaptive icon)
+- Library: green halo around the thumbnail of files already printed successfully and red halo for failed prints (gallery and details views)
+- Library: fixed the whole catalogue showing while a filter (e.g. “To retry”) stayed selected after several quick clicks on the same chip
+- File action menu: new “Already printed” button (printer, settings, spool, Success/Failed); these files show up in Printed OK / To retry and the details sheet (right-click) shows the printer, settings and spool
+- Wiki redesign
+- File details (right-click): the Send to slicer / Open in viewer / Cost breakdown buttons now sit under the thumbnail and stay visible
+- Sidebar: the categories now sit under the logo (header unchanged); clicking a category opens the flyout, which closes after you pick an entry (click elsewhere or Esc also close it)
+
 ## v1.0.8
 
 - Open Filament Database integrated: search a spool (brand, material, colour) in the open catalog and create it in one click with weight, diameter and density already filled in
@@ -231,14 +241,6 @@ What each Stellio version brings (page generated automatically from the changelo
 - Printers: the build volume is now suggested automatically from the model (Bambu, Creality, Prusa, Elegoo, FlashForge…) and stays editable
 - History: new button to create a shareable print report (PNG image with thumbnail, duration, filament, printer and optional cost) to download or copy
 - New “Workshop mode”: full-screen printer display (progress, time left, temperatures) designed for tablets and phones, keeps the screen awake, also reachable via #workshop
-
-## v0.8.4
-
-- Add printer: the compatibility check is up to date (Bambu X2D/P2S/H2, Elegoo Centauri Carbon 1 & 2 and Saturn/Mars resin, FlashForge 5M/5M Pro/AD5X, Creality K1/K2/Ender-3 V3/Hi are recognised as compatible and pick the right type)
-- Add printer: the Bambu Lab label in the type selector now lists every supported family (X1, X2D, P1, P2S, A1, H2)
-- Library: the “New” badge on recent files is now translated in every language
-- Documentation: the READMEs (8 languages) show more screenshots of key features and list the supported printer brands and models
-- Inventories (Spoolman / manual / TigerTag): each section can be collapsed like the Settings sections, state is remembered
 
 🔗 [GitHub Releases](https://github.com/stellio-app/stellio/releases)
 

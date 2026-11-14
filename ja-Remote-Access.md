@@ -5,7 +5,10 @@
 ## スマートフォンとタブレット
 - ライブラリへのモバイルアクセス用 **QR コード**（**インストール可能な PWA**）。
 - **Android コンパニオンアプリ**：専用 QR コード（設定 → モバイルアクセス）で APK をダウンロードできます。内部／外部アドレスの自動切り替え、QR によるペアリング、印刷から直接の写真撮影、OpenPrintTag NFC タグの読み書きに対応します。
+- **Android アプリの更新**：起動時に GitHub で公開された新バージョンをダイアログでお知らせし、ワンタップでダウンロードとインストールができます（チェックサム検証済み）。
 - タブレット／スマートフォン向けの全画面**ワークショップモード**。
+
+[![Android アプリの更新](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/android-update.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/android-update.png)
 
 ## リモートアクセス
 - **Cloudflare Tunnel**（無料、ランダムまたは固定アドレス）、または Cloudflare を避けるための**カスタムアドレス**（ドメイン名、DynDNS、VPN、Tailscale など）。ワンクリックで Cloudflare に戻せます。

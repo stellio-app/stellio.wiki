@@ -5,7 +5,10 @@
 ## 手机和平板
 - 用于手机访问资料库的**二维码**（**可安装的 PWA**）。
 - **Android 配套应用**：专用二维码（设置 → 移动访问）可下载 APK。它支持内外网地址自动切换、二维码配对、直接从打印任务拍照，以及读写 OpenPrintTag NFC 标签。
+- **Android 应用更新**：启动时会弹窗提示 GitHub 上发布的新版本，并可一键下载安装（已校验校验和）。
 - 适用于平板/手机的全屏**工坊模式**。
+
+[![Android 应用更新](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/android-update.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/android-update.png)
 
 ## 远程访问
 - **Cloudflare Tunnel**（免费，随机或固定地址），或**自定义地址**（域名、DynDNS、VPN、Tailscale 等）以避开 Cloudflare，并可一键切回 Cloudflare。

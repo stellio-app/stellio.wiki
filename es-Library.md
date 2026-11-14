@@ -20,10 +20,16 @@
 - Cola **«Imprimir pronto»**, reordenable y enviable al slicer.
 - **Renombrado masivo** (buscar/reemplazar, prefijo, sufijo, numeración) con vista previa.
 - **Deshacer eliminaciones** (`Ctrl+Z`) gracias a una papelera temporal de 5 minutos; vale también para etiquetas, proyectos y fuentes.
+- **Halo verde / rojo** alrededor de la miniatura: verde para un archivo ya impreso con éxito, rojo para una impresión fallida (vistas galería y detalles).
+- **Ya impreso** (menú ⋯ de un archivo): anote a mano una impresión hecha en otro sitio — elija la impresora, los ajustes (perfil del slicer) y la bobina, luego **Logrado** o **Fallido**. El archivo entra en los filtros «Ya logrado» / «Ya fallido» y su ficha (clic derecho) muestra impresora, ajustes y bobina.
 - Selección rápida: `Mayús+clic` para un rango, flechas + `Intro`.
 - **Detección de duplicados** (exactos y de geometría similar).
 - **Origen del modelo**: enlace de origen, autor, licencia, notas, fecha de descarga.
 - **Arrastrar y soltar** archivos 3D desde el explorador, también a través del navegador.
+
+[![Halo verde (logrado) y rojo (fallido) en las miniaturas](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/library-halo.png)
+
+[![«Ya impreso»: impresora, ajustes, bobina](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/es/already-printed.png)
 
 ## Búsqueda
 - Búsqueda clásica y **búsqueda semántica por IA** («busco un soporte para…»), con las búsquedas recientes recordadas.

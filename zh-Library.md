@@ -20,10 +20,16 @@
 - **“即将打印”**队列，可重新排序，可发送到切片软件。
 - **批量重命名**（查找/替换、前缀、后缀、编号），带预览。
 - **撤销删除**（`Ctrl+Z`）：借助 5 分钟的临时回收站；也适用于标签、项目和来源。
+- 缩略图周围的**绿色 / 红色光晕**：绿色表示已成功打印的文件，红色表示打印失败（画廊视图和详情视图）。
+- **已打印**（文件的 ⋯ 菜单）：手动记录在别处完成的打印——选择打印机、设置（切片软件配置）和线材盘，然后点**成功**或**失败**。该文件会进入“已成功 / 已失败”筛选，右键详情页会显示打印机、设置和线材盘。
 - 快速选择：`Shift+点击` 选择范围，方向键 + `Enter`。
 - **重复文件检测**（完全相同和几何相似）。
 - **模型来源**：来源链接、作者、许可证、备注、下载日期。
 - 从文件资源管理器**拖放** 3D 文件，通过浏览器也可使用。
+
+[![缩略图上的绿色（成功）和红色（失败）光晕](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/library-halo.png)
+
+[![“已打印”：打印机、设置、线材盘](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/zh/already-printed.png)
 
 ## 搜索
 - 常规搜索和 **AI 语义搜索**（“我想找一个……的支架”），并记住最近的搜索。

@@ -20,10 +20,16 @@
 - Warteschlange **„Bald drucken"**, umsortierbar, an den Slicer sendbar.
 - **Mehrfach umbenennen** (Suchen/Ersetzen, Präfix, Suffix, Nummerierung) mit Vorschau.
 - **Löschen rückgängig machen** (`Strg+Z`) dank 5-Minuten-Papierkorb; gilt auch für Tags, Projekte und Quellen.
+- **Grüner / roter Schimmer** um die Vorschau: grün für erfolgreich gedruckte Dateien, rot für fehlgeschlagene Drucke (Galerie- und Detailansicht).
+- **Schon gedruckt** (⋯-Menü einer Datei): einen anderswo gemachten Druck von Hand erfassen — Drucker, Einstellungen (Slicer-Profil) und Spule wählen, dann **Erfolgreich** oder **Fehlgeschlagen**. Die Datei erscheint in den Filtern „Erfolgreich gedruckt“ / „Fehlgeschlagen“, ihr Detailblatt (Rechtsklick) zeigt Drucker, Einstellungen und Spule.
 - Schnelle Auswahl: `Umschalt+Klick` für einen Bereich, Pfeiltasten + `Enter`.
 - **Duplikaterkennung** (exakt und ähnliche Geometrie).
 - **Modellherkunft**: Quelllink, Autor, Lizenz, Notizen, Download-Datum.
 - **Drag & Drop** von 3D-Dateien aus dem Datei-Explorer, auch im Browser.
+
+[![Grüner (Erfolg) und roter (Fehlschlag) Schimmer um die Vorschau](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/library-halo.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/library-halo.png)
+
+[![„Schon gedruckt“: Drucker, Einstellungen, Spule](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/already-printed.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/de/already-printed.png)
 
 ## Suche
 - Klassische Suche und **semantische KI-Suche** („Ich suche eine Halterung für …") mit gemerkten letzten Suchen.

@@ -5,7 +5,10 @@
 ## Telefono e tablet
 - **Codice QR** per l'accesso mobile alla libreria (**PWA installabile**).
 - **App Android companion**: un codice QR dedicato (Impostazioni → accesso mobile) scarica l'APK. Gestisce indirizzo interno ed esterno con passaggio automatico, associazione tramite QR, foto direttamente da una stampa e lettura/scrittura di etichette NFC OpenPrintTag.
+- **Aggiornamento dell'app Android**: all'apertura, una finestra segnala la nuova versione pubblicata su GitHub e propone di scaricarla e installarla con un tocco (checksum verificato).
 - **Modalità officina** a schermo intero per tablet/telefono.
+
+[![Aggiornamento dell'app Android](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/android-update.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/it/android-update.png)
 
 ## Accesso remoto
 - **Cloudflare Tunnel** (gratuito, indirizzo casuale o fisso), oppure un **indirizzo personalizzato** (nome di dominio, DynDNS, VPN, Tailscale…) per evitare Cloudflare, con ritorno a Cloudflare con un clic.

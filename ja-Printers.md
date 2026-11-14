@@ -34,6 +34,9 @@
 - 履歴から**前回と同じ設定で再印刷**。
 - **軽量な共同作業モード**：別のデバイスがファイルを見ているとき、または二重送信の前に警告します。
 - 「マイ G-code」から**スライサーで開く**。
+- **プリンターごとのスライサー**：各プリンターに専用の既定スライサー（OrcaSlicer、QIDIStudio、Bambu Studio など）を設定できます。送信時はそのプリンターに紐づくプロファイル（設定・フィラメント）で使用され、プロファイル一覧も切り替わります。
+
+[![プリンターごとのスライサー](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/printer-slicer.png)](https://raw.githubusercontent.com/wiki/stellio-app/stellio/images/v1.0.9/ja/printer-slicer.png)
 
 ## 印刷中
 - **スマートプラグ**（Shelly、Tasmota、Home Assistant）：Stellio がワット数を読み取り、実際の消費電力（kWh）とコストを記録します。
